@@ -4,6 +4,7 @@
 Swing pricing is the process of adjusting a fund’s NAV during the process of buying or selling units of the fund and distributing the part of the costs associated with this trading activity to shareholders associated with this trading activity. NAV per share is adjusted with the swing factor (in percentage) when cash flow exceeds one of the defined thresholds (in fund currency or in percentage). 
 
 FA Fund Management app lets you apply swing pricing and then decide which NAV is considered Official NAV: NAV before swing pricing or NAV after swing pricing. If swing pricing is not applied, then Official NAV is Unswung NAV.
+
 FA Fund Management app lets you apply swing pricing to income distribution. 
 
 ## Setting up swing pricing
