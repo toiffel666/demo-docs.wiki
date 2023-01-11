@@ -22,3 +22,10 @@ To define the percentage of how much NAV of your fund is adjusted, fill in both 
 * For swinging up
 * For swinging down
 
+## Thresholds
+Thresholds is a level at which applying swing pricing is activated.
+To define thresholds for swing pricing, select if thresholds are set in the fund currency or in percentage. Then fill in both of the fields:
+* For swinging up
+* For swinging down
+
+
