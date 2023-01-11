@@ -5,7 +5,8 @@ Swing pricing is the process of adjusting a fund’s NAV during the process of b
 
 FA Fund Management app lets you apply swing pricing and then decide which NAV is considered Official NAV: NAV before swing pricing or NAV after swing pricing. If swing pricing is not applied, then Official NAV is Unswung NAV.
 
-FA Fund Management app lets you apply swing pricing to income distribution. 
+FA Fund Management app lets you apply swing pricing to income distribution. For details, see https://documentation.fasolutions.com/en/income-distribution.html
+
 
 ## Setting up swing pricing
 To set up swing pricing:
